@@ -1,19 +1,26 @@
-# [MUSIC_TITLE_HERE] | (Holloway) Chew, Kean Ho's Soundtracks
+# Whispers of Dawn I | (Holloway) Chew, Kean Ho's Soundtracks
 
 [![chewkeanho-soundtracks](Thumbnails/video-thumbnail.jpg)](#)
 
-[MARKETING DESCRIPTION HERE]
+Since we got a successful exploration path for celtic new age music, why
+not try again for a different result. Here is an entirely different version
+of celtic new age soundtrack.
 
 ```
-#electronicmusic #soundtrack
+#soundtrack #celticpop #uplifting #irish #femalevocal
 
-DO a $(stat TO/FILE) and then remove unnecessary filesystem info HERE
+  File: Audios/Whispers-of-Dawn-I.mp3
+  Size: 11083776        Blocks: 21648      IO Block: 4096   regular file
+Access: 2025-11-03 12:19:11.035481577 +0800
+Modify: 2025-11-03 12:19:23.647547714 +0800
+Change: 2025-11-03 12:19:23.647547714 +0800
+ Birth: 2025-07-31 06:37:50.181308896 +0800
 
-On Published Date: YYYY-MM-DD
-On YouTube since : YYYY-MM-DD
+On Published Date: 2025-07-31
+On YouTube since : 2025-08-10
 ```
 
-[YouTube](#)
+[YouTube](https://www.youtube.com/watch?v=lfYSCNJOy8s)
 
 * [Agreed GIMP License](.internals/terms-of-services/GimpORG_License.pdf)
 * [Agreed GIMP Privacy Policy](.internals/privacy-policy/GimpORG-Privacy-Policy.pdf)
@@ -46,9 +53,9 @@ follows:
 
 ```
 --------------------------------------------------------------------------------
-Title  : [MUSIC_TITLE_HERE]
+Title  : Whispers of Dawn I
 Artist : (Holloway) Chew, Kean Ho + UDIO
-SKU    : chewkeanho-soundtracks-[SKU_HERE]
+SKU    : chewkeanho-soundtracks-whispers-of-dawn-i
 License: (Holloway) Chew, Kean Ho's Proprietary License
 Procure: Coming Soon
 --------------------------------------------------------------------------------
